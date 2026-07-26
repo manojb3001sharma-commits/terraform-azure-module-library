@@ -1,0 +1,22 @@
+[
+ {
+  "RuleID": "hashicorp-tf-password",
+  "Description": "Identified a HashiCorp Terraform password field, risking unauthorized infrastructure configuration and security breaches.",
+  "StartLine": 60,
+  "EndLine": 60,
+  "StartColumn": 4,
+  "EndColumn": 33,
+  "Match": "admin_password = \"jhkppp_123\"\r",
+  "Secret": "\"jhkppp_123\"",
+  "File": "main.tf",
+  "SymlinkFile": "",
+  "Commit": "",
+  "Entropy": 3.0220551,
+  "Author": "",
+  "Email": "",
+  "Date": "",
+  "Message": "",
+  "Tags": [],
+  "Fingerprint": "main.tf:hashicorp-tf-password:60"
+ }
+]
